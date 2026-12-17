@@ -1,0 +1,13 @@
+{
+ "product": "renault-boreal-evolution",
+ "channel": "stable",
+ "version": "1.2.1",
+ "bin": "firmware-1.2.1.bin",
+ "size": 1242944,
+ "sha256": "8dd2266f33ea4352148ec8387269d03543513940ac0859da5e9c27b3c82d74db",
+ "notes_sha256": "b04fd718424351d85d921110e5f513ce2ed169cbe0849b3a65be0e2d241a7c8a",
+ "sig": "MEYCIQDzGr8ktSjhzvpq1jFAugUwAzCDYtL+h6KRuBbtq69glAIhAIHhwLILLxz4WmJrqlh1RY9MeBeQgRht+v9lCjUu3TuC",
+ "date": "2026-12-17",
+ "notes_tr": "İlk imzalı OTA sürümü.",
+ "notes_en": "First signed OTA release."
+}
