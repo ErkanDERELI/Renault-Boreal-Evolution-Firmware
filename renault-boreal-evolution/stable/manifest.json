@@ -1,13 +1,13 @@
 {
  "product": "renault-boreal-evolution",
  "channel": "stable",
- "version": "1.2.1",
- "bin": "firmware-1.2.1.bin",
- "size": 1242944,
- "sha256": "8dd2266f33ea4352148ec8387269d03543513940ac0859da5e9c27b3c82d74db",
- "notes_sha256": "b04fd718424351d85d921110e5f513ce2ed169cbe0849b3a65be0e2d241a7c8a",
- "sig": "MEYCIQDzGr8ktSjhzvpq1jFAugUwAzCDYtL+h6KRuBbtq69glAIhAIHhwLILLxz4WmJrqlh1RY9MeBeQgRht+v9lCjUu3TuC",
- "date": "2026-12-17",
- "notes_tr": "İlk imzalı OTA sürümü.",
- "notes_en": "First signed OTA release."
+ "version": "1.3.0",
+ "bin": "firmware-1.3.0.bin",
+ "size": 1245360,
+ "sha256": "1e46b4a1f41592c82be06badd0bd8eb99a5549291904e5329c50d7b5c72826bd",
+ "notes_sha256": "2b00c13c3f85616f7daf9c645a39cef61de0d86795ffae67382b5f70445a2728",
+ "sig": "MEUCIQCtPSbXs5HB/8WYbvjvSXwA/8DXWja4QgZ1UvNmEPhTxwIgGvq4n7MZ9u28HDQw0kpULhLSBPP9PfQHxY8gM8QeFyc=",
+ "date": "2026-12-18",
+ "notes_tr": "Web paneli ve bağlantı yönetimi güncellemeleri.",
+ "notes_en": "Web panel and connectivity management updates."
 }
